@@ -1,0 +1,12 @@
+print("\n\n******************************************\n")
+print("Welcome to the Mad Libs Game!")
+print("Please enter the following words:")
+print("\n\n******************************************\n")
+
+color = input("Enter a color: ")
+plural_noun = input("Enter a plural noun: ")
+person = input("Enter a person's name: ")
+print("\n\n")
+print(f"Roses are {color},")
+print(f"{plural_noun} are blue,")
+print(f"And I love {person}. ❤️")
