@@ -7,6 +7,7 @@ from numpy.ma.core import maximum
 
 # 1. BASIC LIST METHODS
 # ---------------------
+
 # 1. append()       - Add a single element at the end
 friends = ["Bhima","Gowtham","Suhas","Veekshith","Prathap"]
 friends.append("Ankith")
