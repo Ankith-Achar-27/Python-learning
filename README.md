@@ -1,5 +1,4 @@
 # Python-learning
-# Python Learning
 
 A repository documenting my journey of learning Python, practising programming fundamentals, and strengthening problem-solving skills.
 
